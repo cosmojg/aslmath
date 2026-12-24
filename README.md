@@ -6,11 +6,6 @@ https://aslmath.cosmo.red
 
 ---
 
-## to-do
-* [replace animated GIFs with videos](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/replace-animated-gifs-with-video/)
-
----
-
 ## credits
 * development: Cosmo Guerini
 * direction: Claire Kresge
